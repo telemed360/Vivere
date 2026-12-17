@@ -105,6 +105,14 @@ export function Footer() {
                 </a>
               </li>
               )}
+              {site.emailAdm && (
+              <li className="flex gap-3">
+                <Mail className="mt-0.5 h-[1.05rem] w-[1.05rem] shrink-0 text-brand-400" aria-hidden />
+                <a href={`mailto:${site.emailAdm}`} className="transition-colors hover:text-brand-300 [overflow-wrap:anywhere]">
+                  {site.emailAdm}
+                </a>
+              </li>
+              )}
               <li className="flex gap-3">
                 <Clock className="mt-0.5 h-[1.05rem] w-[1.05rem] shrink-0 text-brand-400" aria-hidden />
                 <span>

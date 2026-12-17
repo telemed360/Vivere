@@ -15,6 +15,8 @@ export const site = {
 
   /** E-mail de contato. */
   email: "contato@viveretelemedicina.com.br",
+  /** Segundo e-mail (administrativo), exibido no rodapé. */
+  emailAdm: "adm.vivereplanos@gmail.com",
 
   /** WhatsApp de atendimento. Formato internacional, só dígitos. */
   whatsapp: "553125203535",
