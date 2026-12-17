@@ -46,7 +46,7 @@ export const site = {
   },
 
   description:
-    "Seu médico, onde você estiver: pronto atendimento online 24h, mais de 30 especialidades e atendimento por vídeo. Planos a partir de R$ 49,90/mês com crédito mensal para medicamentos, sem carência e 100% digital.",
+    "Seu médico, onde você estiver: pronto atendimento online 24h, mais de 30 especialidades e atendimento por vídeo. Planos a partir de R$ 59,99/mês com crédito mensal para medicamentos, sem carência e 100% digital.",
 
   hours: {
     urgencia: "Pronto atendimento 24h, todos os dias",
@@ -116,14 +116,14 @@ export const localPharmacies: { city: string; stores: { name: string; address: s
 /**
  * Medicina online + Farmácia + PBM. Cada tipo de plano tem 3 níveis de crédito
  * mensal para medicamentos (base: Crédito 01 = R$ 120, 02 = R$ 250, 03 = R$ 400 por pessoa).
- * ⚠️ CONFIRMAR: preços da tabela padrão. ⚠️ PENDENTE: 9 links de checkout (sem link, o botão abre o WhatsApp).
+ * Preços iguais aos do checkout. ⚠️ PENDENTE: preço e link de checkout do Casal 800 (A06) e do Familiar 480 (A07) (sem link, o botão abre o WhatsApp).
  */
 export type PlanTier = {
   /** Código interno do plano (A01 a A09). */
   code: string;
   /** Nível de crédito: 1, 2 ou 3. */
   level: 1 | 2 | 3;
-  /** Mensalidade, ex.: "49,90". */
+  /** Mensalidade, ex.: "59,99". */
   price: string;
   /** Crédito mensal para medicamentos, ex.: "120,00". */
   credit: string;
@@ -146,9 +146,9 @@ export const planGroups: PlanGroup[] = [
     who: "Para o titular",
     coverage: "Consultas ilimitadas para o titular",
     tiers: [
-      { code: "A01", level: 1, price: "49,90", credit: "120,00", checkoutUrl: "" },
-      { code: "A02", level: 2, price: "59,90", credit: "250,00", checkoutUrl: "" },
-      { code: "A03", level: 3, price: "69,90", credit: "400,00", checkoutUrl: "" },
+      { code: "A01", level: 1, price: "59,99", credit: "120,00", checkoutUrl: "https://clinica.viveretelemedicina.com.br/checkout/b8c9fb3e-d07a-4f24-a2f2-6fdf5ce615e6/" },
+      { code: "A02", level: 2, price: "69,99", credit: "250,00", checkoutUrl: "https://clinica.viveretelemedicina.com.br/checkout/6704cb7d-250d-4c46-8c06-5d2b7310a299/" },
+      { code: "A03", level: 3, price: "89,99", credit: "400,00", checkoutUrl: "https://clinica.viveretelemedicina.com.br/checkout/fbef8f64-32e9-4282-9b2f-7f0fcb424adb/" },
     ],
   },
   {
@@ -157,8 +157,8 @@ export const planGroups: PlanGroup[] = [
     who: "Titular + cônjuge",
     coverage: "Consultas ilimitadas para titular + cônjuge",
     tiers: [
-      { code: "A04", level: 1, price: "79,90", credit: "240,00", checkoutUrl: "" },
-      { code: "A05", level: 2, price: "89,90", credit: "500,00", checkoutUrl: "" },
+      { code: "A04", level: 1, price: "79,99", credit: "240,00", checkoutUrl: "https://clinica.viveretelemedicina.com.br/checkout/ce21c528-bbd4-426f-baa3-2b0101d326f8/" },
+      { code: "A05", level: 2, price: "99,99", credit: "500,00", checkoutUrl: "https://clinica.viveretelemedicina.com.br/checkout/816b5fad-5620-4796-a490-460d4b2ce0bd/" },
       { code: "A06", level: 3, price: "99,90", credit: "800,00", checkoutUrl: "" },
     ],
   },
@@ -169,8 +169,8 @@ export const planGroups: PlanGroup[] = [
     coverage: "Consultas ilimitadas para titular + 3 dependentes",
     tiers: [
       { code: "A07", level: 1, price: "129,90", credit: "480,00", checkoutUrl: "" },
-      { code: "A08", level: 2, price: "159,90", credit: "1.000,00", checkoutUrl: "" },
-      { code: "A09", level: 3, price: "169,90", credit: "1.600,00", checkoutUrl: "" },
+      { code: "A08", level: 2, price: "149,99", credit: "1.000,00", checkoutUrl: "https://clinica.viveretelemedicina.com.br/checkout/41e01d35-8099-4103-bf4f-42f269f38c61/" },
+      { code: "A09", level: 3, price: "189,99", credit: "1.600,00", checkoutUrl: "https://clinica.viveretelemedicina.com.br/checkout/dc6ac0ba-d3ee-4dc8-ad6b-70b33fb76041/" },
     ],
   },
 ];
@@ -185,7 +185,7 @@ export const planFeatures = [
 ];
 
 /** Menor mensalidade, usada no hero e na descrição do site. */
-export const lowestPrice = "49,90";
+export const lowestPrice = "59,99";
 
 export const companyPlan = {
   name: "Plano Empresarial",

@@ -84,7 +84,7 @@ function PlanCard({ group, index }: { group: PlanGroup; index: number }) {
   const perLife = brl(toNumber(tier.credit) / info.lives);
 
   const href =
-    tier.checkoutUrl ??
+    tier.checkoutUrl ||
     waLink(
       `Olá! Quero assinar o Plano ${info.name} da Vivere com crédito de R$ ${tier.credit} para medicamentos (${tier.code}).`,
     );
