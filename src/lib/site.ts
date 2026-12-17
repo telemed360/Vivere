@@ -116,7 +116,7 @@ export const localPharmacies: { city: string; stores: { name: string; address: s
 /**
  * Medicina online + Farmácia + PBM. Cada tipo de plano tem 3 níveis de crédito
  * mensal para medicamentos (base: Crédito 01 = R$ 120, 02 = R$ 250, 03 = R$ 400 por pessoa).
- * Preços iguais aos do checkout. ⚠️ PENDENTE: preço e link de checkout do Casal 800 (A06) e do Familiar 480 (A07) (sem link, o botão abre o WhatsApp).
+ * Preços e links iguais aos do checkout (sem link, o botão abre o WhatsApp).
  */
 export type PlanTier = {
   /** Código interno do plano (A01 a A09). */
@@ -159,7 +159,7 @@ export const planGroups: PlanGroup[] = [
     tiers: [
       { code: "A04", level: 1, price: "79,99", credit: "240,00", checkoutUrl: "https://clinica.viveretelemedicina.com.br/checkout/ce21c528-bbd4-426f-baa3-2b0101d326f8/" },
       { code: "A05", level: 2, price: "99,99", credit: "500,00", checkoutUrl: "https://clinica.viveretelemedicina.com.br/checkout/816b5fad-5620-4796-a490-460d4b2ce0bd/" },
-      { code: "A06", level: 3, price: "99,90", credit: "800,00", checkoutUrl: "" },
+      { code: "A06", level: 3, price: "129,99", credit: "800,00", checkoutUrl: "https://clinica.viveretelemedicina.com.br/checkout/dae78a45-70b6-450d-8db8-f154abc66ba6/" },
     ],
   },
   {
@@ -168,7 +168,7 @@ export const planGroups: PlanGroup[] = [
     who: "Titular + 3 dependentes",
     coverage: "Consultas ilimitadas para titular + 3 dependentes",
     tiers: [
-      { code: "A07", level: 1, price: "129,90", credit: "480,00", checkoutUrl: "" },
+      { code: "A07", level: 1, price: "119,99", credit: "480,00", checkoutUrl: "https://clinica.viveretelemedicina.com.br/checkout/37801d1e-df1e-47d5-9821-0a4921424474/" },
       { code: "A08", level: 2, price: "149,99", credit: "1.000,00", checkoutUrl: "https://clinica.viveretelemedicina.com.br/checkout/41e01d35-8099-4103-bf4f-42f269f38c61/" },
       { code: "A09", level: 3, price: "189,99", credit: "1.600,00", checkoutUrl: "https://clinica.viveretelemedicina.com.br/checkout/dc6ac0ba-d3ee-4dc8-ad6b-70b33fb76041/" },
     ],

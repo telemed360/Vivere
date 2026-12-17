@@ -51,11 +51,10 @@ Praticamente tudo que muda com frequência está em **um único arquivo**:
 1. `site.whatsapp` / `site.whatsappLabel` — número de atendimento (sem ele, os botões de WhatsApp levam para a seção de planos).
 2. `site.domain` / `site.url` — confirmar o domínio definitivo (hoje: `www.viveretelemedicina.com.br`).
 3. `site.email`, `site.address`, `site.social` e `site.legal` (razão social, CNPJ, responsável técnico com CRM).
-4. Preços do Casal 800 (A06, hoje 99,90) e do Familiar 480 (A07, hoje 129,90) — ainda são da tabela antiga. Os outros sete já seguem o checkout.
-
-5. `checkoutUrl` do Casal 800 (A06) e do Familiar 480 (A07) em `planGroups` — os outros sete já estão configurados.
 
 Já configurado: `site.clinicUrl` (`clinica.viveretelemedicina.com.br`, botão "Consultório virtual") — confirmar.
+
+Preços e links de checkout dos nove planos já configurados em `planGroups`. Se um preço mudar no checkout, atualize também `price`, `lowestPrice` e `site.description`.
 
 Cada plano abre o `checkoutUrl` quando ele existe; sem `checkoutUrl`, o botão
 cai automaticamente no WhatsApp com uma mensagem pronta.
