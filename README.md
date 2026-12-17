@@ -48,11 +48,12 @@ Praticamente tudo que muda com frequência está em **um único arquivo**:
 
 ### ⚠️ Antes de publicar, preencha em `src/lib/site.ts`:
 
-1. `site.whatsapp` / `site.whatsappLabel` — número de atendimento (sem ele, os botões de WhatsApp levam para a seção de planos).
-2. `site.domain` / `site.url` — confirmar o domínio definitivo (hoje: `www.viveretelemedicina.com.br`).
-3. `site.email`, `site.address`, `site.social` e `site.legal` (razão social, CNPJ, responsável técnico com CRM).
+1. `site.domain` / `site.url` — confirmar o domínio definitivo (hoje: `www.viveretelemedicina.com.br`).
+2. `site.email`, `site.address`, `site.social` e `site.legal` (razão social, CNPJ, responsável técnico com CRM).
 
 Já configurado: `site.clinicUrl` (`clinica.viveretelemedicina.com.br`, botão "Consultório virtual") — confirmar.
+
+WhatsApp de atendimento já configurado em `site.whatsapp` / `site.whatsappLabel`: (31) 2520-3535.
 
 Preços e links de checkout dos nove planos já configurados em `planGroups`. Se um preço mudar no checkout, atualize também `price`, `lowestPrice` e `site.description`.
 

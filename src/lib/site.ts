@@ -16,9 +16,9 @@ export const site = {
   /** E-mail de contato. */
   email: "contato@viveretelemedicina.com.br",
 
-  /** ⚠️ PENDENTE: WhatsApp de atendimento. Formato internacional, só dígitos. */
-  whatsapp: "",
-  whatsappLabel: "",
+  /** WhatsApp de atendimento. Formato internacional, só dígitos. */
+  whatsapp: "553125203535",
+  whatsappLabel: "(31) 2520-3535",
 
   /** Consultório virtual (plataforma de teleconsulta), botão do menu. Vazio = botão sem link. */
   clinicUrl: "https://clinica.viveretelemedicina.com.br/",
